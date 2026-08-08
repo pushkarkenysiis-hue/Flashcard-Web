@@ -22,7 +22,7 @@ Flashcard Web is a simple and interactive web application designed to help users
 <br>
 <b>Customization:</b>
 <br>
-Add new flashcards by editing the cards.js file (or wherever your card data is stored).
+Add new flashcards by editing the .js file
 <br>
 Modify styles in style.css to change the look and feel.
 <br>
